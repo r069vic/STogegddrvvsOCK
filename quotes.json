@@ -1,0 +1,659 @@
+{
+  "generated_at": "2026-12-12T13:57:56+00:00",
+  "generated_at_taipei": "2026-12-12T21:57:56+08:00",
+  "mode": "scheduled",
+  "note": "Compare each quote's 'time' with the current time to judge staleness.",
+  "errors": [],
+  "quotes": {
+    "2330": {
+      "market": "TW",
+      "price": 2010.0,
+      "prev_close": 2110.0,
+      "change": -100.0,
+      "change_pct": -4.74,
+      "time": "2026-12-11T06:30:00+00:00",
+      "session": "regular",
+      "currency": "TWD",
+      "exchange": "TWSE",
+      "name": "台積電",
+      "source": "twse-mis"
+    },
+    "2308": {
+      "market": "TW",
+      "price": 955.0,
+      "prev_close": 1045.0,
+      "change": -90.0,
+      "change_pct": -8.61,
+      "time": "2026-12-11T06:30:00+00:00",
+      "session": "regular",
+      "currency": "TWD",
+      "exchange": "TWSE",
+      "name": "台達電",
+      "source": "twse-mis"
+    },
+    "2317": {
+      "market": "TW",
+      "price": 206.0,
+      "prev_close": 213.0,
+      "change": -7.0,
+      "change_pct": -3.29,
+      "time": "2026-12-11T06:30:00+00:00",
+      "session": "regular",
+      "currency": "TWD",
+      "exchange": "TWSE",
+      "name": "鴻海",
+      "source": "twse-mis"
+    },
+    "2059": {
+      "market": "TW",
+      "price": 5875.0,
+      "prev_close": 6525.0,
+      "change": -650.0,
+      "change_pct": -9.96,
+      "time": "2026-12-11T06:30:00+00:00",
+      "session": "regular",
+      "currency": "TWD",
+      "exchange": "TWSE",
+      "name": "川湖",
+      "source": "twse-mis"
+    },
+    "2454": {
+      "market": "TW",
+      "price": 3485.0,
+      "prev_close": 3795.0,
+      "change": -310.0,
+      "change_pct": -8.17,
+      "time": "2026-12-11T06:30:00+00:00",
+      "session": "regular",
+      "currency": "TWD",
+      "exchange": "TWSE",
+      "name": "聯發科",
+      "source": "twse-mis"
+    },
+    "3081": {
+      "market": "TW",
+      "price": 1525.0,
+      "prev_close": 1690.0,
+      "change": -165.0,
+      "change_pct": -9.76,
+      "time": "2026-12-11T06:30:00+00:00",
+      "session": "regular",
+      "currency": "TWD",
+      "exchange": "TPEx",
+      "name": "聯亞",
+      "source": "twse-mis"
+    },
+    "4979": {
+      "market": "TW",
+      "price": 297.0,
+      "prev_close": 329.5,
+      "change": -32.5,
+      "change_pct": -9.86,
+      "time": "2026-12-11T06:30:00+00:00",
+      "session": "regular",
+      "currency": "TWD",
+      "exchange": "TPEx",
+      "name": "華星光",
+      "source": "twse-mis"
+    },
+    "5289": {
+      "market": "TW",
+      "price": 728.0,
+      "prev_close": 798.0,
+      "change": -70.0,
+      "change_pct": -8.77,
+      "time": "2026-12-11T06:30:00+00:00",
+      "session": "regular",
+      "currency": "TWD",
+      "exchange": "TPEx",
+      "name": "宜鼎",
+      "source": "twse-mis"
+    },
+    "QQQ": {
+      "market": "US",
+      "price": 640.57,
+      "prev_close": 632.6,
+      "change": 7.97,
+      "change_pct": 1.26,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "SOXX": {
+      "market": "US",
+      "price": 133.75,
+      "prev_close": 128.74,
+      "change": 5.01,
+      "change_pct": 3.89,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub",
+      "proxy_for": [
+        {
+          "symbol": "^SOX",
+          "note": "Semiconductor index - SOXX is an ETF, not the index value"
+        }
+      ]
+    },
+    "SNDK": {
+      "market": "US",
+      "price": 85.59,
+      "prev_close": 85.43,
+      "change": 0.16,
+      "change_pct": 0.19,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "MU": {
+      "market": "US",
+      "price": 756.75,
+      "prev_close": 709.77,
+      "change": 46.98,
+      "change_pct": 6.62,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "COHR": {
+      "market": "US",
+      "price": 255.83,
+      "prev_close": 239.19,
+      "change": 16.64,
+      "change_pct": 6.96,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "LITE": {
+      "market": "US",
+      "price": 574.78,
+      "prev_close": 552.6,
+      "change": 22.18,
+      "change_pct": 4.01,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "ALNT": {
+      "market": "US",
+      "price": 78.51,
+      "prev_close": 77.735,
+      "change": 0.775,
+      "change_pct": 1.0,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "VRT": {
+      "market": "US",
+      "price": 172.29,
+      "prev_close": 170.46,
+      "change": 1.83,
+      "change_pct": 1.07,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "ETN": {
+      "market": "US",
+      "price": 320.37,
+      "prev_close": 319.93,
+      "change": 0.44,
+      "change_pct": 0.14,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "GEV": {
+      "market": "US",
+      "price": 684.93,
+      "prev_close": 691.76,
+      "change": -6.83,
+      "change_pct": -0.99,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "BE": {
+      "market": "US",
+      "price": 175.94,
+      "prev_close": 180.31,
+      "change": -4.37,
+      "change_pct": -2.42,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "ARM": {
+      "market": "US",
+      "price": 156.95,
+      "prev_close": 152.12,
+      "change": 4.83,
+      "change_pct": 3.18,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "TTWO": {
+      "market": "US",
+      "price": 231.96,
+      "prev_close": 225.8,
+      "change": 6.16,
+      "change_pct": 2.73,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "GDXU": {
+      "market": "US",
+      "price": 57.49,
+      "prev_close": 56.83,
+      "change": 0.66,
+      "change_pct": 1.16,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "LITX": {
+      "market": "US",
+      "price": 8.35,
+      "prev_close": 7.76,
+      "change": 0.59,
+      "change_pct": 7.6,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "MUU": {
+      "market": "US",
+      "price": 13.68,
+      "prev_close": 12.07,
+      "change": 1.61,
+      "change_pct": 13.34,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "SPY": {
+      "market": "US",
+      "price": 705.29,
+      "prev_close": 703.5,
+      "change": 1.79,
+      "change_pct": 0.25,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub",
+      "proxy_for": [
+        {
+          "symbol": "^GSPC",
+          "note": "S&P 500 index - SPY is an ETF; price is ~1/10 of the index level"
+        }
+      ]
+    },
+    "DIA": {
+      "market": "US",
+      "price": 490.21,
+      "prev_close": 491.58,
+      "change": -1.37,
+      "change_pct": -0.28,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "IWM": {
+      "market": "US",
+      "price": 263.25,
+      "prev_close": 264.13,
+      "change": -0.88,
+      "change_pct": -0.33,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "SMH": {
+      "market": "US",
+      "price": 427.03,
+      "prev_close": 413.49,
+      "change": 13.54,
+      "change_pct": 3.27,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "TLT": {
+      "market": "US",
+      "price": 81.78,
+      "prev_close": 81.55,
+      "change": 0.23,
+      "change_pct": 0.28,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "IBIT": {
+      "market": "US",
+      "price": 26.28,
+      "prev_close": 26.755,
+      "change": -0.475,
+      "change_pct": -1.78,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "ETHA": {
+      "market": "US",
+      "price": 32.45,
+      "prev_close": 33.1,
+      "change": -0.65,
+      "change_pct": -1.96,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "MSTR": {
+      "market": "US",
+      "price": 60.16,
+      "prev_close": 64.33,
+      "change": -4.17,
+      "change_pct": -6.48,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "COIN": {
+      "market": "US",
+      "price": 97.53,
+      "prev_close": 100.59,
+      "change": -3.06,
+      "change_pct": -3.04,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "TSM": {
+      "market": "US",
+      "price": 330.97,
+      "prev_close": 324.26,
+      "change": 6.71,
+      "change_pct": 2.07,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "NVDA": {
+      "market": "US",
+      "price": 127.53,
+      "prev_close": 125.57,
+      "change": 1.96,
+      "change_pct": 1.56,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "AMD": {
+      "market": "US",
+      "price": 420.28,
+      "prev_close": 407.45,
+      "change": 12.83,
+      "change_pct": 3.15,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "AVGO": {
+      "market": "US",
+      "price": 350.8,
+      "prev_close": 322.66,
+      "change": 28.14,
+      "change_pct": 8.72,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "QCOM": {
+      "market": "US",
+      "price": 155.65,
+      "prev_close": 151.96,
+      "change": 3.69,
+      "change_pct": 2.43,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "SMCI": {
+      "market": "US",
+      "price": 21.58,
+      "prev_close": 22.37,
+      "change": -0.79,
+      "change_pct": -3.53,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "DELL": {
+      "market": "US",
+      "price": 300.8,
+      "prev_close": 329.99,
+      "change": -29.19,
+      "change_pct": -8.85,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "AAPL": {
+      "market": "US",
+      "price": 338.65,
+      "prev_close": 341.43,
+      "change": -2.78,
+      "change_pct": -0.81,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "HPE": {
+      "market": "US",
+      "price": 42.14,
+      "prev_close": 43.76,
+      "change": -1.62,
+      "change_pct": -3.7,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "AAOI": {
+      "market": "US",
+      "price": 34.99,
+      "prev_close": 34.46,
+      "change": 0.53,
+      "change_pct": 1.54,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "CIEN": {
+      "market": "US",
+      "price": 243.01,
+      "prev_close": 233.57,
+      "change": 9.44,
+      "change_pct": 4.04,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "AXTI": {
+      "market": "US",
+      "price": 33.66,
+      "prev_close": 32.67,
+      "change": 0.99,
+      "change_pct": 3.03,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "MRVL": {
+      "market": "US",
+      "price": 148.86,
+      "prev_close": 145.17,
+      "change": 3.69,
+      "change_pct": 2.54,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "WDC": {
+      "market": "US",
+      "price": 303.89,
+      "prev_close": 296.74,
+      "change": 7.15,
+      "change_pct": 2.41,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "KORU": {
+      "market": "US",
+      "price": 6.64,
+      "prev_close": 6.76,
+      "change": -0.12,
+      "change_pct": -1.78,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub"
+    },
+    "VIXY": {
+      "market": "US",
+      "price": 21.33,
+      "prev_close": 22.01,
+      "change": -0.68,
+      "change_pct": -3.09,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub",
+      "proxy_for": [
+        {
+          "symbol": "^VIX",
+          "note": "VIX index - VIXY holds short-term VIX futures; its moves differ a lot from the VIX index"
+        }
+      ]
+    },
+    "GLD": {
+      "market": "US",
+      "price": 340.79,
+      "prev_close": 338.14,
+      "change": 2.65,
+      "change_pct": 0.78,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub",
+      "proxy_for": [
+        {
+          "symbol": "GC=F",
+          "note": "Gold futures (COMEX GC) - GLD is a gold ETF, not the futures price"
+        }
+      ]
+    },
+    "USO": {
+      "market": "US",
+      "price": 128.87,
+      "prev_close": 136.33,
+      "change": -7.46,
+      "change_pct": -5.47,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub",
+      "proxy_for": [
+        {
+          "symbol": "CL=F",
+          "note": "WTI crude futures - USO is an oil futures ETF, not the front-month price"
+        }
+      ]
+    },
+    "UUP": {
+      "market": "US",
+      "price": 30.17,
+      "prev_close": 30.27,
+      "change": -0.1,
+      "change_pct": -0.33,
+      "time": "2026-12-11T21:00:00+00:00",
+      "session": null,
+      "currency": "USD",
+      "source": "finnhub",
+      "proxy_for": [
+        {
+          "symbol": "DX-Y.NYB",
+          "note": "US Dollar Index (DXY) - UUP is a dollar-index futures ETF, not the index value"
+        }
+      ]
+    },
+    "BTC-USD": {
+      "market": "OTHER",
+      "price": 47808.21,
+      "prev_close": null,
+      "change": null,
+      "change_pct": null,
+      "time": "2026-12-12T13:57:55+00:00",
+      "session": "24x7",
+      "currency": "USD",
+      "exchange": "Coinbase",
+      "source": "coinbase",
+      "open_24h": 46556.2
+    },
+    "ETH-USD": {
+      "market": "OTHER",
+      "price": 1467.17,
+      "prev_close": null,
+      "change": null,
+      "change_pct": null,
+      "time": "2026-12-12T13:57:54+00:00",
+      "session": "24x7",
+      "currency": "USD",
+      "exchange": "Coinbase",
+      "source": "coinbase",
+      "open_24h": 1443.26
+    }
+  }
+}
